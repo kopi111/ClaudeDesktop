@@ -1,6 +1,6 @@
-# Claude Desktop Chat
+# Kopi Assistance
 
-A beautiful, standalone desktop chat application for interacting with Claude AI. Built with pure HTML, CSS, and JavaScript - no dependencies required!
+A beautiful, standalone desktop chat application powered by Claude AI. Built with pure HTML, CSS, and JavaScript - no dependencies required!
 
 ## Features
 
@@ -104,7 +104,7 @@ If you encounter any issues or have questions:
 
 ## Credits
 
-Built with love for the Claude AI community.
+Built by Sergeant Dwayne Aitken. Powered by Anthropic's Claude.
 
 ---
 

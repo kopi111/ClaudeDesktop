@@ -1,0 +1,26 @@
+{
+  "name": "kopi-assistance",
+  "version": "1.0.0",
+  "description": "Kopi Assistance — a beautiful, standalone desktop chat application powered by Claude. Built with pure HTML, CSS, and JavaScript - no dependencies required!",
+  "productName": "Kopi Assistance",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "server": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kopi111/ClaudeDesktop.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/kopi111/ClaudeDesktop/issues"
+  },
+  "homepage": "https://github.com/kopi111/ClaudeDesktop#readme",
+  "devDependencies": {
+    "electron": "^40.6.1"
+  }
+}
